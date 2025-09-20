@@ -1,0 +1,902 @@
+2025-09-20 02:52:25,499 4608 INFO ? odoo: Odoo version 17.0 
+2025-09-20 02:52:25,499 4608 INFO ? odoo: Using configuration file at c:\oxord_meta_community\odoo17\odoo.conf 
+2025-09-20 02:52:25,499 4608 INFO ? odoo: addons paths: ['c:\\oxord_meta_community\\odoo17\\odoo\\addons', 'c:\\users\\oxord\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\oxord_meta_community\\custom_addons'] 
+2025-09-20 02:52:25,499 4608 INFO ? odoo: database: meta@localhost:5432 
+2025-09-20 02:52:25,945 4608 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2025-09-20 02:52:27,150 4608 CRITICAL ? odoo.modules.module: Couldn't load module web 
+2025-09-20 02:52:27,150 4608 ERROR ? odoo.service.server: Failed to load server-wide module `web`.
+The `web` module is provided by the addons found in the `openerp-web` project.
+Maybe you forgot to add those addons in your addons_path configuration. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1317, in load_server_wide_modules
+    odoo.modules.module.load_openerp_module(m)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+ModuleNotFoundError: No module named 'odoo.addons.web'
+2025-09-20 02:52:27,169 4608 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-JEP2P09:8069 
+2025-09-20 02:52:29,165 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:52:29] "GET /odoo HTTP/1.1" 404 - 1 0.004 0.044
+2025-09-20 02:52:29,371 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:52:29] "GET /favicon.ico HTTP/1.1" 404 - 1 0.003 0.152
+2025-09-20 02:52:30,771 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:52:30] "GET /web/service-worker.js HTTP/1.1" 404 - 1 0.003 0.029
+2025-09-20 02:52:39,021 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:52:39] "GET / HTTP/1.1" 404 - 1 0.003 0.031
+2025-09-20 02:53:21,627 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:53:21] "GET / HTTP/1.1" 404 - 1 0.003 0.026
+2025-09-20 02:55:43,594 4608 INFO ? werkzeug: 127.0.0.1 - - [20/Sep/2025 02:55:43] "GET / HTTP/1.1" 404 - 1 0.003 0.037
+2025-09-20 02:57:33,055 4608 INFO ? odoo.service.server: Initiating shutdown 
+2025-09-20 02:57:33,055 4608 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-09-20 02:57:34,101 4608 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 2 connections  
+2025-09-20 03:06:04,037 4352 INFO ? odoo: Odoo version 17.0 
+2025-09-20 03:06:04,037 4352 INFO ? odoo: Using configuration file at c:\oxord_meta_community\odoo17\odoo.conf 
+2025-09-20 03:06:04,037 4352 INFO ? odoo: addons paths: ['c:\\oxord_meta_community\\odoo17\\odoo\\addons', 'c:\\users\\oxord\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\oxord_meta_community\\custom_addons'] 
+2025-09-20 03:06:04,038 4352 INFO ? odoo: database: meta@localhost:5432 
+2025-09-20 03:06:04,191 4352 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2025-09-20 03:06:04,329 4352 CRITICAL ? odoo.modules.module: Couldn't load module web 
+2025-09-20 03:06:04,329 4352 ERROR ? odoo.service.server: Failed to load server-wide module `web`.
+The `web` module is provided by the addons found in the `openerp-web` project.
+Maybe you forgot to add those addons in your addons_path configuration. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1317, in load_server_wide_modules
+    odoo.modules.module.load_openerp_module(m)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+ModuleNotFoundError: No module named 'odoo.addons.web'
+2025-09-20 03:06:04,342 4352 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-JEP2P09:8071 
+2025-09-20 03:06:04,404 4352 ERROR meta_db odoo.modules.loading: Database meta_db not initialized, you can force it with `-i base` 
+2025-09-20 03:06:04,404 4352 INFO meta_db odoo.modules.registry: Registry loaded in 0.064s 
+2025-09-20 03:06:19,742 4352 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:06:19,752 4352 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:06:19] "GET / HTTP/1.1" 500 - 1 0.007 0.017
+2025-09-20 03:06:19,816 4352 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:06:19,818 4352 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:06:19] "GET /favicon.ico HTTP/1.1" 500 - 1 0.000 0.004
+2025-09-20 03:06:59,844 4352 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:06:59,845 4352 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:06:59] "GET / HTTP/1.1" 500 - 1 0.000 0.003
+2025-09-20 03:07:00,162 4352 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:07:00,166 4352 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:07:00] "GET /favicon.ico HTTP/1.1" 500 - 1 0.001 0.008
+2025-09-20 03:07:04,439 4352 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:07:04,440 4352 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:07:05,492 4352 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:07:05,492 4352 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:07:24,765 4352 INFO meta_db odoo.service.server: Initiating shutdown 
+2025-09-20 03:07:24,765 4352 INFO meta_db odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-09-20 03:12:50,317 6508 INFO ? odoo: Odoo version 17.0 
+2025-09-20 03:12:50,318 6508 INFO ? odoo: Using configuration file at c:\oxord_meta_community\odoo17\odoo.conf 
+2025-09-20 03:12:50,318 6508 INFO ? odoo: addons paths: ['c:\\oxord_meta_community\\odoo17\\odoo\\addons', 'c:\\users\\oxord\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\oxord_meta_community\\custom_addons'] 
+2025-09-20 03:12:50,318 6508 INFO ? odoo: database: meta@localhost:5432 
+2025-09-20 03:12:51,632 6508 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2025-09-20 03:12:51,784 6508 CRITICAL ? odoo.modules.module: Couldn't load module web 
+2025-09-20 03:12:51,784 6508 ERROR ? odoo.service.server: Failed to load server-wide module `web`.
+The `web` module is provided by the addons found in the `openerp-web` project.
+Maybe you forgot to add those addons in your addons_path configuration. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1317, in load_server_wide_modules
+    odoo.modules.module.load_openerp_module(m)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+ModuleNotFoundError: No module named 'odoo.addons.web'
+2025-09-20 03:12:51,798 6508 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-JEP2P09:8071 
+2025-09-20 03:12:51,811 6508 INFO meta_db odoo.modules.loading: init db 
+2025-09-20 03:12:52,284 6508 INFO meta_db odoo.modules.loading: loading 1 modules... 
+2025-09-20 03:12:52,284 6508 INFO meta_db odoo.modules.loading: Loading module base (1/1) 
+2025-09-20 03:12:52,301 6508 INFO meta_db odoo.modules.registry: module base: creating or updating database tables 
+2025-09-20 03:12:52,884 6508 INFO meta_db odoo.models: Prepare computation of ir.module.module.menus_by_module 
+2025-09-20 03:12:52,884 6508 INFO meta_db odoo.models: Prepare computation of ir.module.module.reports_by_module 
+2025-09-20 03:12:52,884 6508 INFO meta_db odoo.models: Prepare computation of ir.module.module.views_by_module 
+2025-09-20 03:12:53,083 6508 INFO meta_db odoo.models: Prepare computation of res.partner.user_id 
+2025-09-20 03:12:53,083 6508 INFO meta_db odoo.models: Prepare computation of res.partner.commercial_partner_id 
+2025-09-20 03:12:53,083 6508 INFO meta_db odoo.models: Prepare computation of res.partner.complete_name 
+2025-09-20 03:12:53,083 6508 INFO meta_db odoo.models: Prepare computation of res.partner.company_registry 
+2025-09-20 03:12:53,083 6508 INFO meta_db odoo.models: Prepare computation of res.partner.commercial_company_name 
+2025-09-20 03:12:53,084 6508 INFO meta_db odoo.models: Prepare computation of res.partner.partner_share 
+2025-09-20 03:12:53,147 6508 INFO meta_db odoo.models: Prepare computation of res.currency.decimal_places 
+2025-09-20 03:12:53,188 6508 INFO meta_db odoo.models: Prepare computation of res.company.uses_default_logo 
+2025-09-20 03:12:53,188 6508 INFO meta_db odoo.models: Prepare computation of res.company.logo_web 
+2025-09-20 03:12:53,192 6508 INFO meta_db odoo.models: Computing parent_path for table res_company... 
+2025-09-20 03:12:53,232 6508 INFO meta_db odoo.models: Prepare computation of res.users.signature 
+2025-09-20 03:12:53,232 6508 INFO meta_db odoo.models: Prepare computation of res.users.share 
+2025-09-20 03:12:54,886 6508 INFO meta_db odoo.modules.loading: loading base/data/res_bank.xml 
+2025-09-20 03:12:54,905 6508 INFO meta_db odoo.modules.loading: loading base/data/res.lang.csv 
+2025-09-20 03:12:54,946 6508 INFO meta_db odoo.modules.loading: loading base/data/res_lang_data.xml 
+2025-09-20 03:12:54,997 6508 INFO meta_db odoo.modules.loading: loading base/data/res_partner_data.xml 
+2025-09-20 03:12:55,060 6508 INFO meta_db odoo.modules.loading: loading base/data/res_currency_data.xml 
+2025-09-20 03:12:55,522 6508 INFO meta_db odoo.modules.loading: loading base/data/res_company_data.xml 
+2025-09-20 03:12:55,536 6508 INFO meta_db odoo.modules.loading: loading base/data/res_users_data.xml 
+2025-09-20 03:12:56,612 6508 INFO meta_db odoo.modules.loading: loading base/data/report_paperformat_data.xml 
+2025-09-20 03:12:56,634 6508 INFO meta_db odoo.modules.loading: loading base/data/res_country_data.xml 
+2025-09-20 03:12:56,976 6508 INFO meta_db odoo.modules.loading: loading base/data/ir_demo_data.xml 
+2025-09-20 03:12:56,993 6508 INFO meta_db odoo.modules.loading: loading base/security/base_groups.xml 
+2025-09-20 03:12:57,174 6508 INFO meta_db odoo.modules.loading: loading base/security/base_security.xml 
+2025-09-20 03:12:57,282 6508 INFO meta_db odoo.modules.loading: loading base/views/base_menus.xml 
+2025-09-20 03:12:57,365 6508 INFO meta_db odoo.modules.loading: loading base/views/decimal_precision_views.xml 
+2025-09-20 03:12:57,401 6508 INFO meta_db odoo.modules.loading: loading base/views/res_config_views.xml 
+2025-09-20 03:12:57,417 6508 INFO meta_db odoo.modules.loading: loading base/data/res.country.state.csv 
+2025-09-20 03:12:57,943 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_actions_views.xml 
+2025-09-20 03:12:58,055 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_asset_views.xml 
+2025-09-20 03:12:58,076 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_config_parameter_views.xml 
+2025-09-20 03:12:58,098 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_cron_views.xml 
+2025-09-20 03:12:58,136 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_cron_trigger_views.xml 
+2025-09-20 03:12:58,158 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_filters_views.xml 
+2025-09-20 03:12:58,181 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_mail_server_views.xml 
+2025-09-20 03:12:58,204 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_model_views.xml 
+2025-09-20 03:12:58,321 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_attachment_views.xml 
+2025-09-20 03:12:58,345 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_rule_views.xml 
+2025-09-20 03:12:58,375 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_sequence_views.xml 
+2025-09-20 03:12:58,397 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_ui_menu_views.xml 
+2025-09-20 03:12:58,420 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_ui_view_views.xml 
+2025-09-20 03:12:58,463 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_default_views.xml 
+2025-09-20 03:12:58,485 6508 INFO meta_db odoo.modules.loading: loading base/data/ir_cron_data.xml 
+2025-09-20 03:12:58,502 6508 INFO meta_db odoo.modules.loading: loading base/report/ir_model_report.xml 
+2025-09-20 03:12:58,512 6508 INFO meta_db odoo.modules.loading: loading base/report/ir_model_templates.xml 
+2025-09-20 03:12:58,525 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_logging_views.xml 
+2025-09-20 03:12:58,547 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_qweb_widget_templates.xml 
+2025-09-20 03:12:58,564 6508 INFO meta_db odoo.modules.loading: loading base/views/ir_module_views.xml 
+2025-09-20 03:12:58,611 6508 INFO meta_db odoo.modules.loading: loading base/data/ir_module_category_data.xml 
+2025-09-20 03:12:58,674 6508 INFO meta_db odoo.modules.loading: loading base/data/ir_module_module.xml 
+2025-09-20 03:12:58,871 6508 INFO meta_db odoo.modules.loading: skipping reset_modules_state, ir_module_module table does not exists 
+2025-09-20 03:12:58,871 6508 ERROR meta_db odoo.modules.registry: Failed to load registry 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\tools\cache.py", line 99, in lookup
+    r = d[key]
+        ~^^^^^
+  File "C:\Users\OXORD\AppData\Local\Programs\Python\Python311\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\lru.py", line 34, in __getitem__
+    a = self.d[obj]
+        ~~~~~~^^^^^
+KeyError: ('ir.model.data', <function IrModelData._xmlid_lookup at 0x00000261E076BD80>, 'base.module_category_services_timesheets')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 564, in _tag_root
+    f(rec)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 429, in _tag_record
+    f_val = self.id_get(f_ref, raise_if_not_found=nodeattr2bool(rec, 'forcecreate', True))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 546, in id_get
+    res = self.model_id_get(id_str, raise_if_not_found)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 552, in model_id_get
+    return self.env['ir.model.data']._xmlid_to_res_model_res_id(id_str, raise_if_not_found=raise_if_not_found)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\addons\base\models\ir_model.py", line 2205, in _xmlid_to_res_model_res_id
+    return self._xmlid_lookup(xmlid)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OXORD\AppData\Local\Programs\Python\Python311\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\cache.py", line 104, in lookup
+    value = d[key] = self.method(*args, **kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\addons\base\models\ir_model.py", line 2198, in _xmlid_lookup
+    raise ValueError('External ID not found in the system: %s' % xmlid)
+ValueError: External ID not found in the system: base.module_category_services_timesheets
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 427, in load_modules
+    loaded_modules, processed_modules = load_module_graph(
+                                        ^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 635, in convert_file
+    convert_xml_import(env, module, fp, idref, mode, noupdate)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 701, in convert_xml_import
+    obj.parse(doc.getroot())
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 621, in parse
+    self._tag_root(de)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 564, in _tag_root
+    f(rec)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 577, in _tag_root
+    raise ParseError('while parsing %s:%s, somewhere inside\n%s' % (
+odoo.tools.convert.ParseError: while parsing file:/c:/oxord_meta_community/odoo17/odoo/addons/base/data/ir_module_module.xml:19, somewhere inside
+<record model="ir.module.module" id="base.module_timesheet_grid">
+            <field name="name">timesheet_grid</field>
+            <field name="shortdesc">Timesheets</field>
+            <field name="sequence">65</field>
+            <field name="category_id" ref="base.module_category_services_timesheets"/>
+            <field name="application" eval="True"/>
+            <field name="summary">Track time &amp; costs</field>
+            <field name="license">OEEL-1</field>
+            <field name="author">Odoo S.A.</field>
+            <field name="to_buy" eval="True"/>
+            <field name="icon">/base/static/img/icons/timesheet_grid.png</field>
+            <field name="website">https://www.odoo.com/app/timesheet?utm_source=db&amp;utm_medium=module</field>
+        </record>
+2025-09-20 03:12:58,874 6508 CRITICAL meta_db odoo.service.server: Failed to initialize database `meta_db`. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\tools\cache.py", line 99, in lookup
+    r = d[key]
+        ~^^^^^
+  File "C:\Users\OXORD\AppData\Local\Programs\Python\Python311\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\lru.py", line 34, in __getitem__
+    a = self.d[obj]
+        ~~~~~~^^^^^
+KeyError: ('ir.model.data', <function IrModelData._xmlid_lookup at 0x00000261E076BD80>, 'base.module_category_services_timesheets')
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 564, in _tag_root
+    f(rec)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 429, in _tag_record
+    f_val = self.id_get(f_ref, raise_if_not_found=nodeattr2bool(rec, 'forcecreate', True))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 546, in id_get
+    res = self.model_id_get(id_str, raise_if_not_found)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 552, in model_id_get
+    return self.env['ir.model.data']._xmlid_to_res_model_res_id(id_str, raise_if_not_found=raise_if_not_found)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\addons\base\models\ir_model.py", line 2205, in _xmlid_to_res_model_res_id
+    return self._xmlid_lookup(xmlid)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OXORD\AppData\Local\Programs\Python\Python311\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\cache.py", line 104, in lookup
+    value = d[key] = self.method(*args, **kwargs)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\addons\base\models\ir_model.py", line 2198, in _xmlid_lookup
+    raise ValueError('External ID not found in the system: %s' % xmlid)
+ValueError: External ID not found in the system: base.module_category_services_timesheets
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1369, in preload_registries
+    registry = Registry.new(dbname, update_module=update_module)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\OXORD\AppData\Local\Programs\Python\Python311\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 110, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 427, in load_modules
+    loaded_modules, processed_modules = load_module_graph(
+                                        ^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 635, in convert_file
+    convert_xml_import(env, module, fp, idref, mode, noupdate)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 701, in convert_xml_import
+    obj.parse(doc.getroot())
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 621, in parse
+    self._tag_root(de)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 564, in _tag_root
+    f(rec)
+  File "c:\oxord_meta_community\odoo17\odoo\tools\convert.py", line 577, in _tag_root
+    raise ParseError('while parsing %s:%s, somewhere inside\n%s' % (
+odoo.tools.convert.ParseError: while parsing file:/c:/oxord_meta_community/odoo17/odoo/addons/base/data/ir_module_module.xml:19, somewhere inside
+<record model="ir.module.module" id="base.module_timesheet_grid">
+            <field name="name">timesheet_grid</field>
+            <field name="shortdesc">Timesheets</field>
+            <field name="sequence">65</field>
+            <field name="category_id" ref="base.module_category_services_timesheets"/>
+            <field name="application" eval="True"/>
+            <field name="summary">Track time &amp; costs</field>
+            <field name="license">OEEL-1</field>
+            <field name="author">Odoo S.A.</field>
+            <field name="to_buy" eval="True"/>
+            <field name="icon">/base/static/img/icons/timesheet_grid.png</field>
+            <field name="website">https://www.odoo.com/app/timesheet?utm_source=db&amp;utm_medium=module</field>
+        </record>
+2025-09-20 03:12:58,935 6508 ERROR ? odoo.modules.loading: Database meta_db not initialized, you can force it with `-i base` 
+2025-09-20 03:12:58,935 6508 INFO ? odoo.modules.registry: Registry loaded in 0.060s 
+2025-09-20 03:12:58,936 6508 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:12:58,937 6508 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:12:58] "GET / HTTP/1.1" 500 - 7 0.005 4.785
+2025-09-20 03:12:58,984 6508 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:12:58,985 6508 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:12:58] "GET /favicon.ico HTTP/1.1" 500 - 1 0.001 0.001
+2025-09-20 03:13:29,716 6508 INFO meta_db odoo.service.server: Initiating shutdown 
+2025-09-20 03:13:29,716 6508 INFO meta_db odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-09-20 03:13:30,785 6508 INFO meta_db odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 3 connections  
+2025-09-20 03:17:44,814 1736 INFO ? odoo: Odoo version 17.0 
+2025-09-20 03:17:44,814 1736 INFO ? odoo: Using configuration file at c:\oxord_meta_community\odoo17\odoo.conf 
+2025-09-20 03:17:44,814 1736 INFO ? odoo: addons paths: ['c:\\oxord_meta_community\\odoo17\\odoo\\addons', 'c:\\users\\oxord\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\oxord_meta_community\\custom_addons'] 
+2025-09-20 03:17:44,814 1736 INFO ? odoo: database: meta@localhost:5432 
+2025-09-20 03:17:44,938 1736 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2025-09-20 03:17:45,073 1736 CRITICAL ? odoo.modules.module: Couldn't load module web 
+2025-09-20 03:17:45,074 1736 ERROR ? odoo.service.server: Failed to load server-wide module `web`.
+The `web` module is provided by the addons found in the `openerp-web` project.
+Maybe you forgot to add those addons in your addons_path configuration. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1317, in load_server_wide_modules
+    odoo.modules.module.load_openerp_module(m)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+ModuleNotFoundError: No module named 'odoo.addons.web'
+2025-09-20 03:17:45,089 1736 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-JEP2P09:8071 
+2025-09-20 03:17:50,174 1736 ERROR ? odoo.modules.loading: Database meta_db not initialized, you can force it with `-i base` 
+2025-09-20 03:17:50,175 1736 INFO ? odoo.modules.registry: Registry loaded in 0.044s 
+2025-09-20 03:17:50,176 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:17:50,178 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:17:50] "GET / HTTP/1.1" 500 - 8 0.014 0.193
+2025-09-20 03:17:50,232 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:17:50,233 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:17:50] "GET /favicon.ico HTTP/1.1" 500 - 2 0.003 0.029
+2025-09-20 03:17:51,909 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:17:51,910 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:17:51] "GET / HTTP/1.1" 500 - 2 0.003 0.029
+2025-09-20 03:17:52,237 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:17:52,238 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:17:52] "GET /favicon.ico HTTP/1.1" 500 - 2 0.005 0.045
+2025-09-20 03:18:00,208 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:18:00,209 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:18:00] "GET / HTTP/1.1" 500 - 2 0.005 0.028
+2025-09-20 03:18:00,387 1736 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:18:00,388 1736 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:18:00] "GET /favicon.ico HTTP/1.1" 500 - 2 0.003 0.133
+2025-09-20 03:18:45,127 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:18:45,129 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:18:46,175 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:18:46,175 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:19:45,143 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:19:45,144 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:19:47,197 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:19:47,198 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:20:45,154 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:20:45,154 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:20:48,219 1736 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:20:48,219 1736 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:20:53,451 1736 INFO ? odoo.service.server: Initiating shutdown 
+2025-09-20 03:20:53,451 1736 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-09-20 03:20:54,507 1736 INFO ? odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 3 connections  
+2025-09-20 03:26:58,679 3576 INFO ? odoo: Odoo version 17.0 
+2025-09-20 03:26:58,679 3576 INFO ? odoo: Using configuration file at c:\oxord_meta_community\odoo17\odoo.conf 
+2025-09-20 03:26:58,679 3576 INFO ? odoo: addons paths: ['c:\\oxord_meta_community\\odoo17\\odoo\\addons', 'c:\\users\\oxord\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\oxord_meta_community\\custom_addons'] 
+2025-09-20 03:26:58,680 3576 INFO ? odoo: database: meta@localhost:5432 
+2025-09-20 03:26:58,803 3576 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2025-09-20 03:26:58,940 3576 CRITICAL ? odoo.modules.module: Couldn't load module web 
+2025-09-20 03:26:58,940 3576 ERROR ? odoo.service.server: Failed to load server-wide module `web`.
+The `web` module is provided by the addons found in the `openerp-web` project.
+Maybe you forgot to add those addons in your addons_path configuration. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\service\server.py", line 1317, in load_server_wide_modules
+    odoo.modules.module.load_openerp_module(m)
+  File "c:\oxord_meta_community\odoo17\odoo\modules\module.py", line 395, in load_openerp_module
+    __import__(qualname)
+ModuleNotFoundError: No module named 'odoo.addons.web'
+2025-09-20 03:26:58,957 3576 INFO ? odoo.service.server: HTTP service (werkzeug) running on DESKTOP-JEP2P09:8069 
+2025-09-20 03:27:03,251 3576 ERROR ? odoo.modules.loading: Database meta_db not initialized, you can force it with `-i base` 
+2025-09-20 03:27:03,251 3576 INFO ? odoo.modules.registry: Registry loaded in 0.037s 
+2025-09-20 03:27:03,252 3576 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:27:03,254 3576 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:27:03] "GET / HTTP/1.1" 500 - 8 0.014 0.070
+2025-09-20 03:27:07,457 3576 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:27:07,458 3576 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:27:07] "GET / HTTP/1.1" 500 - 2 0.004 0.029
+2025-09-20 03:27:11,520 3576 ERROR meta_db odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1971, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\service\model.py", line 152, in retrying
+    result = func()
+             ^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1984, in _serve_ir_http
+    ir_http = self.registry['ir.http']
+              ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 2396, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\http.py", line 1976, in _serve_db
+    exc.error_response = self.registry['ir.http']._handle_error(exc)
+                         ~~~~~~~~~~~~~^^^^^^^^^^^
+  File "c:\oxord_meta_community\odoo17\odoo\modules\registry.py", line 209, in __getitem__
+    return self.models[model_name]
+           ~~~~~~~~~~~^^^^^^^^^^^^
+KeyError: 'ir.http'
+2025-09-20 03:27:11,521 3576 INFO meta_db werkzeug: 127.0.0.1 - - [20/Sep/2025 03:27:11] "GET / HTTP/1.1" 500 - 2 0.003 0.140
+2025-09-20 03:27:58,998 3576 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:27:58,999 3576 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:28:00,042 3576 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:28:00,043 3576 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:28:10,473 3576 INFO ? odoo.service.server: Initiating shutdown 
+2025-09-20 03:28:10,473 3576 INFO ? odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2025-09-20 03:28:59,003 3576 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:28:59,004 3576 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
+2025-09-20 03:29:01,066 3576 ERROR meta_db odoo.sql_db: bad query: 
+            SELECT latest_version
+            FROM ir_module_module
+             WHERE name='base'
+        
+ERROR: relation "ir_module_module" does not exist
+LINE 3:             FROM ir_module_module
+                         ^
+ 
+2025-09-20 03:29:01,066 3576 WARNING meta_db odoo.addons.base.models.ir_cron: Tried to poll an undefined table on database meta_db. 
